@@ -1,0 +1,4 @@
+.env
+password.txt
+*.log
+node_modules/
